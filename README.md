@@ -1,0 +1,110 @@
+# SimplyPlay — IPTV & M3U Player (`com.thewizard.simplyplay.iptv`)
+
+> Published by [**TheWizard Studio — TheWizardApps.com**](https://thewizardapps.com) · [Official SimplyPlay Page](https://thewizardapps.com/apps/simplyplay) · Support & Privacy: [`info@thewizardapps.com`](mailto:info@thewizardapps.com)
+>
+> **100% Free · Zero Ads · Zero Accounts · 100% Local Bring-Your-Own-Playlist (BYOP)**
+
+SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, and XMLTV media player built for **Android phones, tablets, foldables, Google TV, Android TV, and Amazon Fire TV**.
+
+> **Important BYOP Notice:** SimplyPlay does **not** include, host, sell, link to, or endorse any TV channels, live streams, playlists, or media content. It ships 100% empty as a standalone local player utility — you must supply your own legally obtained M3U/M3U8 playlist or Xtream source.
+
+---
+
+## Which Download Should I Use?
+
+| Your Device | Recommended Source | Why |
+| :--- | :--- | :--- |
+| **Devices WITH Google Play Store** *(Android phones, tablets, Google TV, certified Android TV)* | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.thewizard.simplyplay.iptv) | Recommended for automatic Play Store updates and Google Play Protect integration. |
+| **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.1 MB, all 22 languages built in, no Google Play services required). |
+
+### Latest Release Direct Links (`v1.1.3` · Build `22`)
+
+- **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
+  `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
+- **Version-Pinned `v1.1.3` APK**:
+  [`SimplyPlay-v1.1.3-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.3/SimplyPlay-v1.1.3-universal.apk)
+- **SHA-256 Checksum File**:
+  [`SimplyPlay-v1.1.3-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.3/SimplyPlay-v1.1.3-universal.apk.sha256)
+- **All Releases**:
+  [github.com/TheWizardaaps/simplyplay-iptv/releases](https://github.com/TheWizardaaps/simplyplay-iptv/releases)
+
+---
+
+## Release Verification Metadata (`v1.1.3`)
+
+| Field | Verified Value |
+| :--- | :--- |
+| **Package ID** | `com.thewizard.simplyplay.iptv` |
+| **Version / Build** | `1.1.3` (`versionCode = 22`) — Direct Edition (Pure BYOP) |
+| **Minimum Android** | Android 7.0+ (API 24+) |
+| **Supported ABIs** | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
+| **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) |
+| **File Size** | `6.1 MB` (`6,369,709 bytes`) |
+| **APK SHA-256 Checksum** | `beb2c46c980fd7158d461db2fe5ac744be2d7307c626dd13cb27f8db7d17d838` |
+| **Signing Certificate SHA-256** | `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67` |
+
+> Always verify the SHA-256 checksum on untrusted networks. See [Troubleshooting & Verification FAQ](docs/TROUBLESHOOTING_FAQ.md#verifying-the-apk-sha-256-checksum).
+
+---
+
+## Step-by-Step Sideload Guides
+
+### 1. Amazon Fire TV Stick / Fire TV Cube / Fire TV Smart TVs
+
+1. Install the free **Downloader** app by AFTVnews from the Amazon Appstore on your Fire TV.
+2. On your Fire TV, open **Settings -> My Fire TV -> Developer Options**:
+   - If *Developer Options* is hidden: go to **Settings -> My Fire TV -> About**, highlight your Fire TV device name, and press the **Select (center)** button **7 times** until *"No need, you are already a developer"* appears, then press Back.
+3. Open **Developer Options -> Install unknown apps**, find **Downloader**, and turn it **ON**.
+4. Open **Downloader**, type the permanent URL below into the address box, and select **Go**:
+   ```text
+   https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk
+   ```
+5. When the download finishes, select **Install**, then **Done** (you can delete the installer `.apk` inside Downloader afterward to save Fire TV storage).
+
+---
+
+### 2. Huawei (AppGallery / HarmonyOS / EMUI) & Non-GMS Android Phones / Tablets
+
+1. Open your mobile browser and tap [**Download `SimplyPlay-universal.apk`**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk).
+2. Open the downloaded `.apk` from your browser downloads or **Files** app.
+3. If prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
+4. **Updating Later:** Future Direct Edition releases use the exact same release signing certificate (`d927b55f...`), so installing a newer version updates in place without erasing your playlists, favorites, or settings.
+
+---
+
+### 3. AOSP Android TV Boxes & Smart Projectors (No Play Store)
+
+1. **Option A (USB Drive):** Download [`SimplyPlay-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) on a computer or phone, copy it onto a FAT32/exFAT USB flash drive, plug the USB drive into the TV box, and open it with your TV's File Manager to install.
+2. **Option B (Local Wi-Fi):** Send the `.apk` from your phone to the TV box over Wi-Fi using *LocalSend* or *Send Files to TV*, then open and install it on the TV.
+
+> **Switching between Google Play and GitHub Direct APK?** Export a `.siptv` backup first — Google Play builds and Direct APK builds use different signing keys. See the [Troubleshooting FAQ](docs/TROUBLESHOOTING_FAQ.md#app-not-installed-as-package-conflicts-with-an-existing-package).
+
+---
+
+## 60-Second First-Launch Setup Guide
+
+1. **12-Second Phone -> TV Wi-Fi QR Clone (Skip Typing on a TV Remote):**
+   - Load your M3U playlist or Xtream source on your **phone** first (or tap a `.m3u` / `.m3u8` / `.siptv` file directly in WhatsApp, Telegram, Gmail, or Android Files and choose **"Open with SimplyPlay"**).
+   - Open SimplyPlay on your **TV -> Settings -> Phone Wi-Fi QR Sync** to display the pairing QR code.
+   - Scan the QR code from SimplyPlay on your phone to securely clone your providers, custom categories, favorites, and subtitle API keys over local Wi-Fi.
+2. **Test Playlists Before Adding:** Use the free zero-upload browser checker at [**thewizardapps.com/tools/m3u-validator**](https://thewizardapps.com/tools/m3u-validator).
+3. **Full User Guide (22 Languages):** Visit [**thewizardapps.com/apps/simplyplay**](https://thewizardapps.com/apps/simplyplay).
+
+---
+
+## Key Capabilities
+
+- **Universal Playback (`Media3 1.11.1`):** Native HLS, MPEG-DASH, RTSP, SmoothStreaming, MPEG-TS, MP4, MKV, AVI, MOV, `#KODIPROP` ClearKey / Widevine DRM, and adaptive anti-freeze buffering.
+- **Per-Channel Controls:** Remembered aspect ratio, Hardware/Software decoder selector, live audio delay lip-sync (`-1000 ms` to `+2000 ms`), remembered audio/subtitle tracks, and SubDL / OpenSubtitles lookup.
+- **Live TV Guide & DVR:** 15-minute bucketed XMLTV EPG grid, FTS4 full-text search with parental hidden-category enforcement, server catch-up, local disk DVR live rewind, and 2–4 screen Multi-View.
+- **10-Foot TV UX:** D-pad 3-pane Live TV + inline mini-preview, `0–9` channel number jump, last-channel recall, and 12h background provider/EPG sync.
+- **Encrypted Backups & Local Security:** Full `.siptv` backup/restore with optional password-based **AES-256-GCM + PBKDF2-HMAC-SHA256** encryption; Android Keystore encryption at rest for subtitle keys; minimal permissions (`INTERNET` and `ACCESS_NETWORK_STATE` only).
+
+---
+
+## Documentation & Support
+
+- [Troubleshooting & Sideload FAQ](docs/TROUBLESHOOTING_FAQ.md)
+- [Provider Portal Deep-Link & File-Open Spec (`simplyplay://add`)](docs/PROVIDER_DEEPLINK_SPEC.md)
+- [Release Changelog](CHANGELOG.md)
+- Support & Privacy Inquiries: [`info@thewizardapps.com`](mailto:info@thewizardapps.com) · [TheWizardApps.com](https://thewizardapps.com)

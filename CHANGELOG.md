@@ -1,0 +1,17 @@
+# Changelog — SimplyPlay Direct Edition
+
+All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
+
+## `v1.1.3` (Build `22`) — 2026-12-17
+
+### Direct Edition Highlights
+- **100% Pure Empty-Shell BYOP:** Ships completely empty with zero bundled channels, zero pre-filled playlists, and zero built-in third-party directory URLs — matching full Bring-Your-Own-Playlist compliance.
+- **Universal Non-Play Compatibility:** Tailored for Amazon Fire TV Stick/Cube, Huawei devices without GMS, AOSP TV boxes, and de-Googled Android (`Android 7.0+ / API 24+`). Hides Play Store rating/review prompts and routes studio links cleanly to `https://thewizardapps.com`.
+- **All 22 Languages Bundled Offline:** Instant language switching across all 22 supported locales on Phone, Tablet, and TV without Play Core dynamic splits.
+- **Core Media3 1.11.1 & TV Features:** Adaptive anti-freeze buffering, `#KODIPROP` ClearKey/Widevine DRM, Live TV Disk DVR timeshift, 2–4 screen Multi-View, LAN Wi-Fi QR Phone-to-TV cloning, `simplyplay://add` 1-tap onboarding, and AES-256-GCM encrypted `.siptv` backups.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 22`)
+- **Size:** `6.1 MB` (`6,369,709 bytes`)
+- **APK SHA-256:** `beb2c46c980fd7158d461db2fe5ac744be2d7307c626dd13cb27f8db7d17d838`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
