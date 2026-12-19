@@ -4,9 +4,9 @@
 >
 > **100% Free · Zero Ads · Zero Accounts · 100% Local Bring-Your-Own-Playlist (BYOP)**
 
-SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, and XMLTV media player built for **Android phones, tablets, foldables, Google TV, Android TV, and Amazon Fire TV**.
+SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Portal (virtual MAC), and XMLTV media player built for **Android phones, tablets, foldables, Google TV, Android TV, and Amazon Fire TV**.
 
-> **Important BYOP Notice:** SimplyPlay does **not** include, host, sell, link to, or endorse any TV channels, live streams, playlists, or media content. It ships 100% empty as a standalone local player utility — you must supply your own legally obtained M3U/M3U8 playlist or Xtream source.
+> **Important BYOP Notice:** SimplyPlay does **not** include, host, sell, link to, or endorse any TV channels, live streams, playlists, or media content. It ships 100% empty as a standalone local player utility — you must supply your own legally obtained M3U/M3U8 playlist, Xtream source, or STB Portal credentials.
 
 ---
 
@@ -15,32 +15,32 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, and XMLTV
 | Your Device | Recommended Source | Why |
 | :--- | :--- | :--- |
 | **Devices WITH Google Play Store** *(Android phones, tablets, Google TV, certified Android TV)* | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.thewizard.simplyplay.iptv) | Recommended for automatic Play Store updates and Google Play Protect integration. |
-| **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.1 MB, all 22 languages built in, no Google Play services required). |
+| **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.5 MB, all 22 languages built in, no Google Play services required). |
 
-### Latest Release Direct Links (`v1.1.3` · Build `22`)
+### Latest Release Direct Links (`v1.1.4` · Build `25`)
 
 - **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
   `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
-- **Version-Pinned `v1.1.3` APK**:
-  [`SimplyPlay-v1.1.3-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.3/SimplyPlay-v1.1.3-universal.apk)
+- **Version-Pinned `v1.1.4` APK**:
+  [`SimplyPlay-v1.1.4-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.4/SimplyPlay-v1.1.4-universal.apk)
 - **SHA-256 Checksum File**:
-  [`SimplyPlay-v1.1.3-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.3/SimplyPlay-v1.1.3-universal.apk.sha256)
+  [`SimplyPlay-v1.1.4-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.4/SimplyPlay-v1.1.4-universal.apk.sha256)
 - **All Releases**:
   [github.com/TheWizardaaps/simplyplay-iptv/releases](https://github.com/TheWizardaaps/simplyplay-iptv/releases)
 
 ---
 
-## Release Verification Metadata (`v1.1.3`)
+## Release Verification Metadata (`v1.1.4`)
 
 | Field | Verified Value |
 | :--- | :--- |
 | **Package ID** | `com.thewizard.simplyplay.iptv` |
-| **Version / Build** | `1.1.3` (`versionCode = 22`) — Direct Edition (Pure BYOP) |
+| **Version / Build** | `1.1.4` (`versionCode = 25`) — Direct Edition (Pure BYOP) |
 | **Minimum Android** | Android 7.0+ (API 24+) |
 | **Supported ABIs** | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
 | **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) |
-| **File Size** | `6.1 MB` (`6,369,709 bytes`) |
-| **APK SHA-256 Checksum** | `beb2c46c980fd7158d461db2fe5ac744be2d7307c626dd13cb27f8db7d17d838` |
+| **File Size** | `6.5 MB` (`6,831,009 bytes`) |
+| **APK SHA-256 Checksum** | `ff9eb4da3615a4c5e879ec0d26a762a7c5920f68d17fb4b5377f49358322bd79` |
 | **Signing Certificate SHA-256** | `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67` |
 
 > Always verify the SHA-256 checksum on untrusted networks. See [Troubleshooting & Verification FAQ](docs/TROUBLESHOOTING_FAQ.md#verifying-the-apk-sha-256-checksum).
@@ -95,6 +95,10 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, and XMLTV
 ## Key Capabilities
 
 - **Universal Playback (`Media3 1.11.1`):** Native HLS, MPEG-DASH, RTSP, SmoothStreaming, MPEG-TS, MP4, MKV, AVI, MOV, `#KODIPROP` ClearKey / Widevine DRM, and adaptive anti-freeze buffering.
+- **Stream Quality Ranking & Auto-Failover:** Ranks duplicate streams from your own playlists, automatically fails over on playback interruption, and provides an in-player `Sources (N)` switcher.
+- **Personalized BYOP Sports Hub:** Organizes sports channels from your playlist across **Live**, **Schedule**, and **Channels**, with followed teams, collapsible sections, and 1-tap region/category filter chips.
+- **Pre-Sync & Bulk Category / Channel Filtering:** Choose categories before syncing, toggle visibility in bulk (`Hide All` / `Show All` / `Only Matching`), and hide/restore individual channels with per-channel eye toggles.
+- **STB Portal (Virtual MAC):** Connect to Stalker/STB portals using a user-entered or generated virtual MAC ID (zero hardware MAC reads).
 - **Per-Channel Controls:** Remembered aspect ratio, Hardware/Software decoder selector, live audio delay lip-sync (`-1000 ms` to `+2000 ms`), remembered audio/subtitle tracks, and SubDL / OpenSubtitles lookup.
 - **Live TV Guide & DVR:** 15-minute bucketed XMLTV EPG grid, FTS4 full-text search with parental hidden-category enforcement, server catch-up, local disk DVR live rewind, and 2–4 screen Multi-View.
 - **10-Foot TV UX:** D-pad 3-pane Live TV + inline mini-preview, `0–9` channel number jump, last-channel recall, and 12h background provider/EPG sync.

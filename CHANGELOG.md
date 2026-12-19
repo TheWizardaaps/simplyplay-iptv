@@ -2,6 +2,21 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.1.4` (Build `25`) — 2026-12-19
+
+### What's New in `v1.1.4`
+- **Personalized BYOP Sports Hub:** Organizes sports channels from your own playlist across **Live**, **Schedule**, and **Channels** with compact search, 1-tap region/prefix chips, followed teams, collapsible category sections with preview caps, and 1-tap category/channel hiding. Includes display-name EPG fallback, numeric `tvg-id` matching, inline kickoff schedule parsing, and standby/empty-slot filtering.
+- **Stream Quality Ranking & Auto-Failover:** Matches duplicate streams across your playlists, ranks higher-quality streams, switches automatically on playback errors, and adds an in-player `Sources (N)` selector.
+- **Pre-Sync & Bulk Category / Channel Visibility Filters:** Selective category picker before downloading large playlists, bulk `Hide All` / `Show All` / `Only Matching` actions, fixed Show/Hide eye icons, and a Live TV `Show hidden channels (N)` toggle with per-channel eye controls.
+- **Virtual-MAC STB Portal Support:** Adds Stalker/STB portal source onboarding using strictly user-supplied or generated virtual MAC identifiers (zero hardware MAC address reads).
+- **EPG & SQLite Stability Fixes:** Resolves SQLDelight `NullPointerException` issues on EPG window queries and improves streaming XMLTV parsing reliability.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 25`)
+- **Size:** `6.5 MB` (`6,831,009 bytes`)
+- **APK SHA-256:** `ff9eb4da3615a4c5e879ec0d26a762a7c5920f68d17fb4b5377f49358322bd79`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.3` (Build `22`) — 2026-12-17
 
 ### Direct Edition Highlights
