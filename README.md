@@ -1,6 +1,6 @@
 # SimplyPlay — IPTV & M3U Player (`com.thewizard.simplyplay.iptv`)
 
-> Published by [**TheWizard Studio — TheWizardApps.com**](https://thewizardapps.com) · [Official SimplyPlay Page](https://thewizardapps.com/apps/simplyplay) · Support & Privacy: [`info@thewizardapps.com`](mailto:info@thewizardapps.com)
+> Published by [**TheWizard Studio — TheWizardApps.com**](https://thewizardapps.com) · [Official SimplyPlay Page](https://thewizardapps.com/apps/simplyplay) · [Reddit Community (`r/SimplyPlayIPTV`)](https://www.reddit.com/r/SimplyPlayIPTV/) · Support & Privacy: [`info@thewizardapps.com`](mailto:info@thewizardapps.com)
 >
 > **100% Free · Zero Ads · Zero Accounts · 100% Local Bring-Your-Own-Playlist (BYOP)**
 
@@ -108,6 +108,7 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 
 ## Documentation & Support
 
+- [Official Reddit Community (`r/SimplyPlayIPTV`)](https://www.reddit.com/r/SimplyPlayIPTV/) — Bug reports, feature requests & TV setup tips *(player discussion only — zero IPTV providers or playlists)*
 - [Troubleshooting & Sideload FAQ](docs/TROUBLESHOOTING_FAQ.md)
 - [Provider Portal Deep-Link & File-Open Spec (`simplyplay://add`)](docs/PROVIDER_DEEPLINK_SPEC.md)
 - [Release Changelog](CHANGELOG.md)

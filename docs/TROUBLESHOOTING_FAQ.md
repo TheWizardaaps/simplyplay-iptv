@@ -1,6 +1,6 @@
 # SimplyPlay — Troubleshooting & Sideload FAQ
 
-> Published by [**TheWizard Studio — TheWizardApps.com**](https://thewizardapps.com) · [Official SimplyPlay Page](https://thewizardapps.com/apps/simplyplay) · Support: [`info@thewizardapps.com`](mailto:info@thewizardapps.com)
+> Published by [**TheWizard Studio — TheWizardApps.com**](https://thewizardapps.com) · [Official SimplyPlay Page](https://thewizardapps.com/apps/simplyplay) · [Reddit (`r/SimplyPlayIPTV`)](https://www.reddit.com/r/SimplyPlayIPTV/) · Support: [`info@thewizardapps.com`](mailto:info@thewizardapps.com)
 
 ---
 
