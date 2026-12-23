@@ -50,17 +50,17 @@ Some budget AOSP TV sticks or older Fire TV devices struggle with certain hardwa
 ## My Playlist Shows Empty Channels or Fails to Parse
 
 1. Test your playlist syntax locally in your browser using the zero-upload validator at [**thewizardapps.com/tools/m3u-validator**](https://thewizardapps.com/tools/m3u-validator).
-2. Double-check whether your source is an **M3U/M3U8 URL**, **Xtream Codes** (`Server URL + Username + Password`), or **STB Portal** (`Portal URL + Virtual MAC`) and select the matching tab when adding the source.
+2. Double-check whether your source is an **M3U/M3U8 URL**, **Xtream Codes** (`Server URL + Username + Password`), **STB Portal** (`Portal URL + Virtual MAC`), or **Jellyfin** (`Server URL + Username + optional Password`) and select the matching tab when adding the source.
 3. Never share private playlist URLs, tokens, or Xtream credentials in public GitHub issues.
 
 ---
 
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.4`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.5`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.4-universal.apk`):**
-  `ff9eb4da3615a4c5e879ec0d26a762a7c5920f68d17fb4b5377f49358322bd79`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.5-universal.apk`):**
+  `7de4d09c02ab9273b6e4fcb37f8f58486f62c111dc42b42c46c50d08a35ae822`
 
 ### Linux / macOS
 ```bash

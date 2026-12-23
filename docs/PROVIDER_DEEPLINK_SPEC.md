@@ -49,6 +49,33 @@ simplyplay://add?type=xtream&server=<PERCENT_ENCODED_BASE_URL>&username=<USER>&p
 | `epg` (alias `xmltv`) | No | Optional override XMLTV URL if different from the server's default `xmltv.php`. |
 | `ua` (alias `user_agent`) | No | Optional custom `User-Agent`. |
 
+### C. Personal Jellyfin Server Mode
+
+```text
+simplyplay://add?type=jellyfin&server=<PERCENT_ENCODED_JELLYFIN_URL>&user=<USERNAME>&pass=<OPTIONAL_PASSWORD>&name=<DISPLAY_NAME>
+```
+
+| Parameter | Required | Notes |
+| :--- | :---: | :--- |
+| `type` | Recommended | Set to `jellyfin`. |
+| `server` (alias `host` / `url`) | **Yes** | Base Jellyfin URL (e.g. `http://192.168.1.50:8096` or `https://media.example.com`). Trailing `/web` or `/web/index.html` paths are stripped automatically. |
+| `username` (alias `user`) | **Yes** | Jellyfin user name. |
+| `password` (alias `pass`) | No | Optional for local/LAN Jellyfin accounts configured without a password. |
+| `name` (alias `title`) | No | Friendly server display name shown in SimplyPlay. |
+
+### D. Virtual-MAC STB Portal Mode
+
+```text
+simplyplay://add?type=stalker&portal=<PERCENT_ENCODED_PORTAL_URL>&mac=<VIRTUAL_MAC>&name=<DISPLAY_NAME>
+```
+
+| Parameter | Required | Notes |
+| :--- | :---: | :--- |
+| `type` | Recommended | Set to `stalker` (alias `stb`). |
+| `portal` (alias `server` / `url`) | **Yes** | Portal base URL (`http://portal.example.com/c/`). |
+| `mac` | **Yes** | User-supplied virtual MAC profile identifier (`00:1A:79:XX:XX:XX`). SimplyPlay never reads device hardware MAC addresses. |
+| `name` (alias `title`) | No | Friendly portal display name. |
+
 ---
 
 ## 3. Android Chrome `intent://` Button with Automatic Play Store Fallback

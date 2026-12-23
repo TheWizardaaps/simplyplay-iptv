@@ -2,6 +2,20 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.1.5` (Build `26`) — 2026-12-23
+
+### What's New in `v1.1.5`
+- **Personal Jellyfin Home Server Support:** Connect directly to your own Jellyfin server (`Live TV`, native `TV Guide` EPG, `Movies`, and `Series` with dynamic episode loading, poster/backdrop artwork, selective library folder pre-sync, passwordless local accounts, and `simplyplay://add?type=jellyfin` 1-tap deep links).
+- **Streamlined Online & Local Subtitles:** Removes the OpenSubtitles consumer API key flow so end users are never prompted for blocked third-party consumer keys, keeping free **SubDL** online subtitle lookup alongside embedded tracks and local `.srt`/`.vtt`/`.ass` files.
+- **Stability & Performance Fixes:** Eliminates synchronous main-thread channel-index stalls on 30,000+ channel playlists, hardens local LAN Wi-Fi QR socket timeout handling, and avoids duplicate Live TV HLS playback handoffs on `#EXT-X-ENDLIST` streams.
+- **UI & 22-Language Polish:** Wider mobile provider dialogs with single-line labels and embedded password eye toggles, cleaner passwordless deep-link confirmation cards, and accurate singular/plural counts (`1 title`, `1 show`, `Search 1 category…`, `1 item`) across all 22 bundled languages.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 26`)
+- **Size:** `6.5 MB` (`6,866,745 bytes`)
+- **APK SHA-256:** `7de4d09c02ab9273b6e4fcb37f8f58486f62c111dc42b42c46c50d08a35ae822`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.4` (Build `25`) — 2026-12-19
 
 ### What's New in `v1.1.4`
