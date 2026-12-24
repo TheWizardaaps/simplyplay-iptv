@@ -19,6 +19,8 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 
 ### Latest Release Direct Links (`v1.1.5` · Build `26`)
 
+- **Fire TV / Android TV Downloader Code** *(always downloads latest universal APK)*:
+  **`5043078`** · [`http://aftv.news/5043078`](http://aftv.news/5043078)
 - **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
   `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
 - **Version-Pinned `v1.1.5` APK**:
@@ -55,10 +57,11 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 2. On your Fire TV, open **Settings -> My Fire TV -> Developer Options**:
    - If *Developer Options* is hidden: go to **Settings -> My Fire TV -> About**, highlight your Fire TV device name, and press the **Select (center)** button **7 times** until *"No need, you are already a developer"* appears, then press Back.
 3. Open **Developer Options -> Install unknown apps**, find **Downloader**, and turn it **ON**.
-4. Open **Downloader**, type the permanent URL below into the address box, and select **Go**:
+4. Open **Downloader**, enter Downloader code **`5043078`** (or [`http://aftv.news/5043078`](http://aftv.news/5043078) / the full permanent URL below) into the address box, and select **Go**:
    ```text
-   https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk
+   5043078
    ```
+   *(Direct URL: `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`)*
 5. When the download finishes, select **Install**, then **Done** (you can delete the installer `.apk` inside Downloader afterward to save Fire TV storage).
 
 ---
