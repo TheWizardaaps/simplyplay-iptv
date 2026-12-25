@@ -64,15 +64,16 @@ Starting in **`v1.1.6`**, SimplyPlay leaves `Serial Number`, `Device ID`, `Devic
   2. If your provider specifically requires non-blank MAG hardware IDs, open the source settings, expand **Advanced STB IDs**, and tap **Fill Virtual MAG IDs** (or enter the exact `SN` / `Device ID` / `Device ID 2` / `Signature` assigned by your provider).
   3. Close any other active session on the same MAC address before retrying, as single-connection panels temporarily lock simultaneous logins.
 - **If your portal returns `HTTP 404`:** Confirm the base portal URL (for example `http://portal.example.com/c/` or `http://portal.example.com/stalker_portal/c/`) and verify that your virtual MAC address is active with your provider.
+- **If channels load but Live TV, Movies, or Series won't play:** Update to **`v1.1.7+`**, which forwards portal cookies (`mac`, `PHPSESSID`, balancer affinity), `X-User-Agent`, and `Referer` across stream redirects and HLS segments, protects single-use `play_token` Live streams from being opened twice by Disk DVR, and resolves Ministra 5.3+ multi-level VOD/Series file handles.
 
 ---
 
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.6`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.7`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.6-universal.apk`):**
-  `457a8c39894f6defd7e5ff9bde11cf6cee99a8890096932b6b564c0381f1a6be`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.7-universal.apk`):**
+  `a0afbf31b5ea030a1c8d6ae54185fa40cb3c9023038c7912567e812062552acb`
 
 ### Linux / macOS
 ```bash

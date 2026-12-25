@@ -17,32 +17,32 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 | **Devices WITH Google Play Store** *(Android phones, tablets, Google TV, certified Android TV)* | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.thewizard.simplyplay.iptv) | Recommended for automatic Play Store updates and Google Play Protect integration. |
 | **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.6 MB, all 22 languages built in, no Google Play services required). |
 
-### Latest Release Direct Links (`v1.1.6` · Build `27`)
+### Latest Release Direct Links (`v1.1.7` · Build `28`)
 
 - **Fire TV / Android TV Downloader Code** *(always downloads latest universal APK)*:
   **`5043078`** · [`http://aftv.news/5043078`](http://aftv.news/5043078)
 - **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
   `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
-- **Version-Pinned `v1.1.6` APK**:
-  [`SimplyPlay-v1.1.6-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.6/SimplyPlay-v1.1.6-universal.apk)
+- **Version-Pinned `v1.1.7` APK**:
+  [`SimplyPlay-v1.1.7-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.7/SimplyPlay-v1.1.7-universal.apk)
 - **SHA-256 Checksum File**:
-  [`SimplyPlay-v1.1.6-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.6/SimplyPlay-v1.1.6-universal.apk.sha256)
+  [`SimplyPlay-v1.1.7-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.7/SimplyPlay-v1.1.7-universal.apk.sha256)
 - **All Releases**:
   [github.com/TheWizardaaps/simplyplay-iptv/releases](https://github.com/TheWizardaaps/simplyplay-iptv/releases)
 
 ---
 
-## Release Verification Metadata (`v1.1.6`)
+## Release Verification Metadata (`v1.1.7`)
 
 | Field | Verified Value |
 | :--- | :--- |
 | **Package ID** | `com.thewizard.simplyplay.iptv` |
-| **Version / Build** | `1.1.6` (`versionCode = 27`) — Direct Edition (Pure BYOP) |
+| **Version / Build** | `1.1.7` (`versionCode = 28`) — Direct Edition (Pure BYOP) |
 | **Minimum Android** | Android 7.0+ (API 24+) |
 | **Supported ABIs** | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
 | **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) + 75+ subtitle/audio languages |
-| **File Size** | `6.6 MB` (`6,922,645 bytes`) |
-| **APK SHA-256 Checksum** | `457a8c39894f6defd7e5ff9bde11cf6cee99a8890096932b6b564c0381f1a6be` |
+| **File Size** | `6.6 MB` (`6,939,029 bytes`) |
+| **APK SHA-256 Checksum** | `a0afbf31b5ea030a1c8d6ae54185fa40cb3c9023038c7912567e812062552acb` |
 | **Signing Certificate SHA-256** | `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67` |
 
 > Always verify the SHA-256 checksum on untrusted networks. See [Troubleshooting & Verification FAQ](docs/TROUBLESHOOTING_FAQ.md#verifying-the-apk-sha-256-checksum).

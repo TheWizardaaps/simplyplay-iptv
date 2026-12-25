@@ -2,6 +2,21 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.1.7` (Build `28`) — 2026-12-25
+
+### What's New in `v1.1.7`
+- **Stalker / Ministra Stream Playback Fixes (Live TV, Movies & Series):**
+  - **Authenticated Header & Cookie Forwarding:** Forwards `Cookie: mac=...; stb_lang=en; timezone=UTC` plus sticky session and load-balancer `Set-Cookie` values, `X-User-Agent`, `User-Agent`, and post-redirect `Referer` across ExoPlayer, TV Mini-Preview, Multi-View, redirects, and HLS segments.
+  - **Single-Use `play_token` Protection:** Disables the separate local Disk DVR pre-reader for Stalker Live TV streams so single-use playback tokens are never consumed before ExoPlayer opens the stream.
+  - **Ministra 5.3+ Multi-Level VOD & Series File Resolution:** Resolves `has_files=1` movies via `movie_id` lookup and 3-level series episodes (`movie_id` → `season_id` → `episode_id`) directly to the real `/media/file_<id>.mpg` handle without misusing episode row IDs or `series=` parameters, with `type=series` → `type=vod` episode listing fallback.
+  - **Prefix-Only `cmd`, Direct `use_http_tmp_link=0`, & Malformed Link Recovery:** Handles prefix-only commands (`"ffmpeg "`) using `cmds[]` entries and `link_id` fallback, honors explicit `use_http_tmp_link=0` / `use_load_balancing=0` direct URLs, rejects broken `?stream=&` or empty-filename responses, and retries with `/ch/<link_id>_` or omitting `forced_storage`.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 28`)
+- **Size:** `6.6 MB` (`6,939,029 bytes`)
+- **APK SHA-256:** `a0afbf31b5ea030a1c8d6ae54185fa40cb3c9023038c7912567e812062552acb`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.6` (Build `27`) — 2026-12-25
 
 ### What's New in `v1.1.6`
