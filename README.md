@@ -15,34 +15,34 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 | Your Device | Recommended Source | Why |
 | :--- | :--- | :--- |
 | **Devices WITH Google Play Store** *(Android phones, tablets, Google TV, certified Android TV)* | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.thewizard.simplyplay.iptv) | Recommended for automatic Play Store updates and Google Play Protect integration. |
-| **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.5 MB, all 22 languages built in, no Google Play services required). |
+| **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.6 MB, all 22 languages built in, no Google Play services required). |
 
-### Latest Release Direct Links (`v1.1.5` · Build `26`)
+### Latest Release Direct Links (`v1.1.6` · Build `27`)
 
 - **Fire TV / Android TV Downloader Code** *(always downloads latest universal APK)*:
   **`5043078`** · [`http://aftv.news/5043078`](http://aftv.news/5043078)
 - **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
   `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
-- **Version-Pinned `v1.1.5` APK**:
-  [`SimplyPlay-v1.1.5-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.5/SimplyPlay-v1.1.5-universal.apk)
+- **Version-Pinned `v1.1.6` APK**:
+  [`SimplyPlay-v1.1.6-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.6/SimplyPlay-v1.1.6-universal.apk)
 - **SHA-256 Checksum File**:
-  [`SimplyPlay-v1.1.5-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.5/SimplyPlay-v1.1.5-universal.apk.sha256)
+  [`SimplyPlay-v1.1.6-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.6/SimplyPlay-v1.1.6-universal.apk.sha256)
 - **All Releases**:
   [github.com/TheWizardaaps/simplyplay-iptv/releases](https://github.com/TheWizardaaps/simplyplay-iptv/releases)
 
 ---
 
-## Release Verification Metadata (`v1.1.5`)
+## Release Verification Metadata (`v1.1.6`)
 
 | Field | Verified Value |
 | :--- | :--- |
 | **Package ID** | `com.thewizard.simplyplay.iptv` |
-| **Version / Build** | `1.1.5` (`versionCode = 26`) — Direct Edition (Pure BYOP) |
+| **Version / Build** | `1.1.6` (`versionCode = 27`) — Direct Edition (Pure BYOP) |
 | **Minimum Android** | Android 7.0+ (API 24+) |
 | **Supported ABIs** | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
-| **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) |
-| **File Size** | `6.5 MB` (`6,866,745 bytes`) |
-| **APK SHA-256 Checksum** | `7de4d09c02ab9273b6e4fcb37f8f58486f62c111dc42b42c46c50d08a35ae822` |
+| **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) + 75+ subtitle/audio languages |
+| **File Size** | `6.6 MB` (`6,922,645 bytes`) |
+| **APK SHA-256 Checksum** | `457a8c39894f6defd7e5ff9bde11cf6cee99a8890096932b6b564c0381f1a6be` |
 | **Signing Certificate SHA-256** | `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67` |
 
 > Always verify the SHA-256 checksum on untrusted networks. See [Troubleshooting & Verification FAQ](docs/TROUBLESHOOTING_FAQ.md#verifying-the-apk-sha-256-checksum).
@@ -102,8 +102,8 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 - **Personalized BYOP Sports Hub:** Organizes sports channels from your playlist across **Live**, **Schedule**, and **Channels**, with followed teams, collapsible sections, and 1-tap region/category filter chips.
 - **Pre-Sync & Bulk Category / Channel Filtering:** Choose categories before syncing, toggle visibility in bulk (`Hide All` / `Show All` / `Only Matching`), and hide/restore individual channels with per-channel eye toggles.
 - **Personal Jellyfin Home Server:** Connect to your own Jellyfin server for Live TV, native TV Guide EPG, Movies, and Series with selective library folder pre-sync and passwordless LAN account support.
-- **STB Portal (Virtual MAC):** Connect to Stalker/STB portals using a user-entered or generated virtual MAC ID (zero hardware MAC reads).
-- **Per-Channel Controls:** Remembered aspect ratio, Hardware/Software decoder selector, live audio delay lip-sync (`-1000 ms` to `+2000 ms`), remembered audio/subtitle tracks, and SubDL & embedded/local subtitle lookup.
+- **STB Portal (Virtual MAC):** Connect to Stalker/Ministra portals using a user-entered or generated virtual MAC ID, blank-by-default or optional virtual `SN`/`Device ID` overrides, automatic redirect/`ajax_loader` discovery, and native 24h portal EPG sync (zero hardware MAC or device ID reads).
+- **Per-Channel Controls:** Remembered aspect ratio, Hardware/Software decoder selector, live audio delay lip-sync (`-1000 ms` to `+2000 ms`), remembered audio/subtitle tracks, and SubDL & embedded/local subtitle lookup with a searchable 75+ language picker, custom ISO-639 codes, and automatic `Windows-1250`..`1257` encoding repair.
 - **Live TV Guide & DVR:** 15-minute bucketed XMLTV EPG grid, FTS4 full-text search with parental hidden-category enforcement, server catch-up, local disk DVR live rewind, and 2–4 screen Multi-View.
 - **10-Foot TV UX:** D-pad 3-pane Live TV + inline mini-preview, `0–9` channel number jump, last-channel recall, and 12h background provider/EPG sync.
 - **Encrypted Backups & Local Security:** Full `.siptv` backup/restore with optional password-based **AES-256-GCM + PBKDF2-HMAC-SHA256** encryption; Android Keystore encryption at rest for subtitle keys; minimal permissions (`INTERNET` and `ACCESS_NETWORK_STATE` only).

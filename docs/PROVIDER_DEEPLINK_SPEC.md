@@ -66,7 +66,7 @@ simplyplay://add?type=jellyfin&server=<PERCENT_ENCODED_JELLYFIN_URL>&user=<USERN
 ### D. Virtual-MAC STB Portal Mode
 
 ```text
-simplyplay://add?type=stalker&portal=<PERCENT_ENCODED_PORTAL_URL>&mac=<VIRTUAL_MAC>&name=<DISPLAY_NAME>
+simplyplay://add?type=stalker&portal=<PERCENT_ENCODED_PORTAL_URL>&mac=<VIRTUAL_MAC>&name=<DISPLAY_NAME>&sn=<OPTIONAL_SN>&device_id=<OPTIONAL_DEV_ID>&device_id2=<OPTIONAL_DEV_ID2>&signature=<OPTIONAL_SIG>&epg=<OPTIONAL_XMLTV_URL>&ua=<OPTIONAL_USER_AGENT>
 ```
 
 | Parameter | Required | Notes |
@@ -75,6 +75,12 @@ simplyplay://add?type=stalker&portal=<PERCENT_ENCODED_PORTAL_URL>&mac=<VIRTUAL_M
 | `portal` (alias `server` / `url`) | **Yes** | Portal base URL (`http://portal.example.com/c/`). |
 | `mac` | **Yes** | User-supplied virtual MAC profile identifier (`00:1A:79:XX:XX:XX`). SimplyPlay never reads device hardware MAC addresses. |
 | `name` (alias `title`) | No | Friendly portal display name. |
+| `sn` (alias `serial_number`) | No | Optional virtual STB serial number override (defaults to blank). |
+| `device_id` (alias `dev_id`) | No | Optional virtual Device ID override (defaults to blank). |
+| `device_id2` (alias `dev_id2`) | No | Optional virtual Device ID 2 override (defaults to blank). |
+| `signature` (alias `sig`) | No | Optional virtual STB signature override (defaults to blank). |
+| `epg` (alias `xmltv`) | No | Optional override XMLTV URL if different from the portal's native `get_epg_info` guide. |
+| `ua` (alias `user_agent`) | No | Optional custom HTTP `User-Agent`. |
 
 ---
 

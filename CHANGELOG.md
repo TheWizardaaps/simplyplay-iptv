@@ -2,6 +2,18 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.1.6` (Build `27`) — 2026-12-25
+
+### What's New in `v1.1.6`
+- **75+ World Subtitle & Audio Languages + Custom ISO Codes:** Searchable D-pad and touch language picker covering 75 world languages (including **Romanian (`Română`)**, Central/Eastern European, Nordic, Balkan, South/Southeast Asian, and Middle Eastern languages) across Settings and Online Subtitles (SubDL), custom ISO-639 code entry, pinned quick-chips, and automatic `Windows-1250`..`1257` legacy subtitle encoding repair.
+- **Strict Stalker / Ministra STB Portal Compatibility (`404` & `423` Fixes):** Defaults Serial Number and Device IDs to blank (`""`) so blank-profile portals no longer return `HTTP 423 Locked`, adds expandable **Advanced STB IDs (`SN` / `Device ID` / `Device ID 2` / `Signature`)** with 1-tap **Fill Virtual MAG IDs** and **Clear** chips (100% virtual — zero hardware MAC/ID reads), echoes `handshake` `prehash` + `random` inside `get_profile` `metrics`, maintains sticky session cookies, runs catalog discovery sequentially, discovers HTTP `3xx` / HTML `/c/` redirects and `/c/xpcom.common.js` (`ajax_loader`) endpoints, preserves `423`/`401`/`403` errors across all 22 UI languages, forwards post-redirect `Referer` headers to streams, syncs native 24h `get_epg_info` portal EPG data, and supports `sn`/`device_id`/`device_id2`/`signature` on `simplyplay://add?type=stalker` deep links.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 27`)
+- **Size:** `6.6 MB` (`6,922,645 bytes`)
+- **APK SHA-256:** `457a8c39894f6defd7e5ff9bde11cf6cee99a8890096932b6b564c0381f1a6be`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.5` (Build `26`) — 2026-12-23
 
 ### What's New in `v1.1.5`

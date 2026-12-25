@@ -55,12 +55,24 @@ Some budget AOSP TV sticks or older Fire TV devices struggle with certain hardwa
 
 ---
 
+## STB Portal Returns HTTP 404 or HTTP 423 (Locked)
+
+Starting in **`v1.1.6`**, SimplyPlay leaves `Serial Number`, `Device ID`, `Device ID 2`, and `Signature` **blank by default** (matching portals bound to blank STB profiles), sends requests sequentially for single-connection firewalls, and automatically probes `/c/` redirects and `/c/xpcom.common.js` (`ajax_loader`) endpoints.
+
+- **If your portal returns `HTTP 423 (Locked)`:**
+  1. Keep **Advanced STB IDs** blank first — most portals accept blank IDs and reject mismatched synthetic ones.
+  2. If your provider specifically requires non-blank MAG hardware IDs, open the source settings, expand **Advanced STB IDs**, and tap **Fill Virtual MAG IDs** (or enter the exact `SN` / `Device ID` / `Device ID 2` / `Signature` assigned by your provider).
+  3. Close any other active session on the same MAC address before retrying, as single-connection panels temporarily lock simultaneous logins.
+- **If your portal returns `HTTP 404`:** Confirm the base portal URL (for example `http://portal.example.com/c/` or `http://portal.example.com/stalker_portal/c/`) and verify that your virtual MAC address is active with your provider.
+
+---
+
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.5`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.6`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.5-universal.apk`):**
-  `7de4d09c02ab9273b6e4fcb37f8f58486f62c111dc42b42c46c50d08a35ae822`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.6-universal.apk`):**
+  `457a8c39894f6defd7e5ff9bde11cf6cee99a8890096932b6b564c0381f1a6be`
 
 ### Linux / macOS
 ```bash
