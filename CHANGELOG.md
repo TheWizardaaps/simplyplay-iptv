@@ -2,6 +2,18 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.1.9` (Build `30`) — 2026-12-27
+
+### What's New in `v1.1.9`
+- **7–14 Day Multi-Protocol TV Archive Browser:** Browse and replay up to 7–14 days of past broadcasts per channel with `Today`, `Yesterday`, and date chips, an `All N days` cross-day search bar, and automatic 1-hour replay slots on days without EPG titles. Accessible from the in-player **TV Archive** chip, the **Archive (history/clock)** button on catch-up channel rows, channel long-press -> **Browse Archive**, and **Browse Archive** inside the TV Guide (EPG). Supports **Xtream Codes** (`timeshift` + multi-day `get_simple_data_table`), **M3U / M3U8** (`catchup="default|append|shift|flussonic|xc"`, `catchup-days` / `tvg-rec`, and `catchup-source` templates), and **Stalker / Ministra STB Portals** (`tv_archive=1` paginated `get_simple_data_table` + `create_link` playback), backed by 14-day local EPG retention across all 22 UI languages.
+- **Large-Playlist Memory, TV Stick & Startup Stability:** Zero-regex pure-Kotlin channel name normalizer and `4K / FHD / HD / Backup` duplicate channel indexer eliminate native Android ICU regex heap churn and `OutOfMemoryError`s on 40,000+ channel lists and low-RAM TV sticks; startup and WorkManager database maintenance now run strictly on background `Dispatchers.IO` threads to prevent startup and background-sync ANRs.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 30`)
+- **Size:** `6.7 MB` (`6,987,977 bytes`)
+- **APK SHA-256:** `79f044a1a29cc830dff7a06cecc8a46eae4d76f8c336b6345703c279c3c37ce2`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.7` (Build `28`) — 2026-12-25
 
 ### What's New in `v1.1.7`

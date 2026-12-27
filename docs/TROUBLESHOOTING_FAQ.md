@@ -70,10 +70,10 @@ Starting in **`v1.1.6`**, SimplyPlay leaves `Serial Number`, `Device ID`, `Devic
 
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.7`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.9`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.7-universal.apk`):**
-  `a0afbf31b5ea030a1c8d6ae54185fa40cb3c9023038c7912567e812062552acb`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.9-universal.apk`):**
+  `79f044a1a29cc830dff7a06cecc8a46eae4d76f8c336b6345703c279c3c37ce2`
 
 ### Linux / macOS
 ```bash
