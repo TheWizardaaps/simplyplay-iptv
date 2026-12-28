@@ -68,12 +68,21 @@ Starting in **`v1.1.6`**, SimplyPlay leaves `Serial Number`, `Device ID`, `Devic
 
 ---
 
+## MPD / DASH / DRM Streams or Custom Headers Fail to Open
+
+Starting in **`v1.2.0`**, SimplyPlay parses extensionless `#KODIPROP:inputstream.adaptive.manifest_type=mpd|dash|hls|ism`, `drm_legacy`, Widevine / PlayReady / ClearKey (including multi-key Hex, Base64, Base64URL, and JWK), URL pipe headers (`|Origin=...&User-Agent=...`), `#EXTHTTP`, `#EXTVLCOPT` (`http-origin`, `http-cookie`), and DRM `license_key` pipe headers (`|Headers|R{SSM}|`) across Mobile Fullscreen, Multi-View, Cast, and Android TV Live Mini-Preview.
+
+- Make sure your stream uses a valid ClearKey pair (`kidHex:keyHex` or Base64/JWK) or a reachable Widevine/PlayReady license URL.
+- Hardware Widevine L1/L3 support depends on your specific device/ROM; ClearKey works on Android 7.0+ without vendor provisioning.
+
+---
+
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.1.9`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.2.0`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.1.9-universal.apk`):**
-  `79f044a1a29cc830dff7a06cecc8a46eae4d76f8c336b6345703c279c3c37ce2`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.2.0-universal.apk`):**
+  `ca46649c1886ee4477e56a0404ca65caf6c2c7149c810bf86c220e8e3e6c7968`
 
 ### Linux / macOS
 ```bash

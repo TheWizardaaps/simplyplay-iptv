@@ -17,32 +17,32 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 | **Devices WITH Google Play Store** *(Android phones, tablets, Google TV, certified Android TV)* | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.thewizard.simplyplay.iptv) | Recommended for automatic Play Store updates and Google Play Protect integration. |
 | **Devices WITHOUT Google Play Store** *(Amazon Fire TV Stick / Cube, Fire TV Smart TVs, Huawei HarmonyOS / EMUI, AOSP TV Boxes & Projectors, De-Googled Android)* | [**Download Universal APK (`SimplyPlay-universal.apk`)**](https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk) | Official **Direct Edition** universal APK (`Android 7.0+`, ~6.7 MB, all 22 languages built in, no Google Play services required). |
 
-### Latest Release Direct Links (`v1.1.9` · Build `30`)
+### Latest Release Direct Links (`v1.2.0` · Build `31`)
 
 - **Fire TV / Android TV Downloader Code** *(always downloads latest universal APK)*:
   **`5043078`** · [`http://aftv.news/5043078`](http://aftv.news/5043078)
 - **Permanent Latest APK URL** *(best for Fire TV Downloader & bookmarks)*:
   `https://github.com/TheWizardaaps/simplyplay-iptv/releases/latest/download/SimplyPlay-universal.apk`
-- **Version-Pinned `v1.1.9` APK**:
-  [`SimplyPlay-v1.1.9-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.9/SimplyPlay-v1.1.9-universal.apk)
+- **Version-Pinned `v1.2.0` APK**:
+  [`SimplyPlay-v1.2.0-universal.apk`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.2.0/SimplyPlay-v1.2.0-universal.apk)
 - **SHA-256 Checksum File**:
-  [`SimplyPlay-v1.1.9-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.1.9/SimplyPlay-v1.1.9-universal.apk.sha256)
+  [`SimplyPlay-v1.2.0-universal.apk.sha256`](https://github.com/TheWizardaaps/simplyplay-iptv/releases/download/v1.2.0/SimplyPlay-v1.2.0-universal.apk.sha256)
 - **All Releases**:
   [github.com/TheWizardaaps/simplyplay-iptv/releases](https://github.com/TheWizardaaps/simplyplay-iptv/releases)
 
 ---
 
-## Release Verification Metadata (`v1.1.9`)
+## Release Verification Metadata (`v1.2.0`)
 
 | Field | Verified Value |
 | :--- | :--- |
 | **Package ID** | `com.thewizard.simplyplay.iptv` |
-| **Version / Build** | `1.1.9` (`versionCode = 30`) — Direct Edition (Pure BYOP) |
+| **Version / Build** | `1.2.0` (`versionCode = 31`) — Direct Edition (Pure BYOP) |
 | **Minimum Android** | Android 7.0+ (API 24+) |
 | **Supported ABIs** | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) |
 | **Languages** | 22 languages bundled offline (`en`, `ar`, `de`, `es`, `fa`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-CN`, `zh-TW`) + 75+ subtitle/audio languages |
-| **File Size** | `6.7 MB` (`6,987,977 bytes`) |
-| **APK SHA-256 Checksum** | `79f044a1a29cc830dff7a06cecc8a46eae4d76f8c336b6345703c279c3c37ce2` |
+| **File Size** | `6.7 MB` (`7,017,829 bytes`) |
+| **APK SHA-256 Checksum** | `ca46649c1886ee4477e56a0404ca65caf6c2c7149c810bf86c220e8e3e6c7968` |
 | **Signing Certificate SHA-256** | `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67` |
 
 > Always verify the SHA-256 checksum on untrusted networks. See [Troubleshooting & Verification FAQ](docs/TROUBLESHOOTING_FAQ.md#verifying-the-apk-sha-256-checksum).
@@ -97,7 +97,9 @@ SimplyPlay is a fast, lightweight, 100% local M3U, M3U8, Xtream Codes, STB Porta
 
 ## Key Capabilities
 
-- **Universal Playback (`Media3 1.11.1`):** Native HLS, MPEG-DASH, RTSP, SmoothStreaming, MPEG-TS, MP4, MKV, AVI, MOV, `#KODIPROP` ClearKey / Widevine DRM, and adaptive anti-freeze buffering.
+- **Universal Playback & Full DRM (`Media3 1.11.1`):** Native HLS, MPEG-DASH (`mpd`/`dash`), RTSP, SmoothStreaming (`ism`), MPEG-TS, MP4, MKV, AVI, MOV, `#KODIPROP` `manifest_type` & `drm_legacy`, Widevine / PlayReady / ClearKey DRM (multi-key, Hex, Base64, Base64URL, JWK), URL/license pipe headers, `#EXTHTTP` & `#EXTVLCOPT` (`http-origin`, `http-cookie`) across fullscreen, Multi-View, Cast, and Android TV Live Mini-Preview, plus adaptive anti-freeze buffering.
+- **High-Speed Huge-Playlist Engine (270,000+ Items):** Zero-regex attribute parsing, fast series-title detection, lightweight SQLite queries, single-pass partitioning, and chunked `4,000`-row syncs keep massive playlists fast and low-memory on TV sticks and phones.
+- **Clean Right-Aligned Wall Clock & Everyday UX:** Non-disruptive tabular clock (`Always Visible` / `Player & TV` / `Hidden`) synced to device 12h/24h format and minute rollover, **Recently Watched Channels** shelf on Mobile & TV Home, persistent **`● ACTIVE`** channel indicator badge, and a **retractable Groups & Categories side menu** (drawer/split-pane on Mobile & Tablet + collapsible `Pane 1` rail on Android TV).
 - **Stream Quality Ranking & Auto-Failover:** Ranks duplicate streams from your own playlists, automatically fails over on playback interruption, and provides an in-player `Sources (N)` switcher.
 - **Personalized BYOP Sports Hub:** Organizes sports channels from your playlist across **Live**, **Schedule**, and **Channels**, with followed teams, collapsible sections, and 1-tap region/category filter chips.
 - **Pre-Sync & Bulk Category / Channel Filtering:** Choose categories before syncing, toggle visibility in bulk (`Hide All` / `Show All` / `Only Matching`), and hide/restore individual channels with per-channel eye toggles.

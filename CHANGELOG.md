@@ -2,6 +2,22 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.2.0` (Build `31`) — 2026-12-28
+
+### What's New in `v1.2.0`
+- **Full Real-World DRM / MPD / DASH / SmoothStreaming & Custom Stream Headers:** Supports extensionless `#KODIPROP:inputstream.adaptive.manifest_type=mpd|dash|hls|ism`, URL pipe headers (`|Header=Val&...`), `inputstream.adaptive.stream_headers`/`manifest_headers`, `#EXTHTTP:{...}`, `#EXTVLCOPT:http-origin`/`http-cookie`, Widevine/PlayReady/remote-ClearKey `license_key` pipe syntax (`|Headers|R{SSM}|`), Kodi 21+ `drm_legacy=<scheme>|<key>`, PlayReady, and multi-key/Hex/Base64/Base64URL/JWK ClearKey across Fullscreen Player, Multi-View, Cast, and **Android TV Live Mini-Preview** (fixing TV mini-preview ignoring DRM), while automatically bypassing local Disk DVR on DRM/DASH/SmoothStreaming streams.
+- **Clean, Non-Disruptive, Right-Aligned Wall Clock:** Tabular-digit clock respecting device 12h/24h format with exact minute rollover across Mobile, Tablet, Fullscreen Player (controls visible & hidden), Multi-View, and 10-foot Android TV (`statusBarsPadding()` safe on AOSP boxes), configurable in Settings (`Always Visible` / `Player & TV` / `Hidden`) and included in `.siptv` backups across all 22 UI languages.
+- **Recently Watched Channels Shelf on Mobile Home:** Brings Mobile Home to parity with Android TV Home with quick-resume cards and active channel border highlighting.
+- **Active Channel Highlight & Badge (`● ACTIVE`):** Remembers and highlights the currently in-use/last active channel across Live playback, zapping, archive replay, and TV mini-preview with an inline **`● ACTIVE`** badge in channel lists.
+- **Retractable Groups & Categories Side Menu:** Vertical sidebar with instant group filter search on Mobile/Tablet Live TV (auto-retracting slide-over drawer on phones without popping up the keyboard, split-pane sidebar on tablets), plus a collapsible `Pane 1` rail on Android TV Live TV with compact icon-only command pill so all 6 action pills fit unclipped at 1080p.
+- **270,000+ Item Playlist Parse & Sync Speedup:** Zero-regex attribute parsing and series-title fast-reject, lightweight 2-column SQLite queries, single-pass M3U entry partitioning, and `4,000`-row batched DB/FTS sync commits for dramatically faster processing of huge playlists.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 31`)
+- **Size:** `6.7 MB` (`7,017,829 bytes`)
+- **APK SHA-256:** `ca46649c1886ee4477e56a0404ca65caf6c2c7149c810bf86c220e8e3e6c7968`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.1.9` (Build `30`) — 2026-12-27
 
 ### What's New in `v1.1.9`
