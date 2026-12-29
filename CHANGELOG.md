@@ -2,6 +2,18 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.2.1` (Build `32`) — 2026-12-29
+
+### What's New in `v1.2.1`
+- **2-Phase Progressive Xtream Sync & Fast SQLite Inserts:** Live TV commits and opens immediately while Movies, Series, Account Info, and EPG finish syncing in the background. Adds a `64 KB` streaming read buffer, zero-regex `XtreamClient` metadata/year/trailer/Base64 parsing, and fast direct SQLite inserts on initial imports (preserving enriched metadata via `COALESCE` on refreshes) to eliminate long waits on large Xtream servers and Android TV boxes.
+- **Android TV Hero Banner D-Pad Up Scroll Fix:** Fixed TV Home, Movies, Series, Sports, and Settings scrolling so pressing D-pad Up snaps cleanly to the top hero banner (including after async hero banner loading).
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 32`)
+- **Size:** `6.7 MB` (`7,034,213 bytes`)
+- **APK SHA-256:** `df11e4d12e7a47ff5a51ae1b1343b45c983650d55807b2d92264548146b1890e`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.2.0` (Build `31`) — 2026-12-28
 
 ### What's New in `v1.2.0`

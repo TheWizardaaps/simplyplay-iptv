@@ -79,10 +79,10 @@ Starting in **`v1.2.0`**, SimplyPlay parses extensionless `#KODIPROP:inputstream
 
 ## Verifying the APK SHA-256 Checksum
 
-Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.2.0`:
+Before installing on any device, you can confirm the downloaded `.apk` matches the official release hash for `v1.2.1`:
 
-- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.2.0-universal.apk`):**
-  `ca46649c1886ee4477e56a0404ca65caf6c2c7149c810bf86c220e8e3e6c7968`
+- **Expected SHA-256 (`SimplyPlay-universal.apk` / `SimplyPlay-v1.2.1-universal.apk`):**
+  `df11e4d12e7a47ff5a51ae1b1343b45c983650d55807b2d92264548146b1890e`
 
 ### Linux / macOS
 ```bash
