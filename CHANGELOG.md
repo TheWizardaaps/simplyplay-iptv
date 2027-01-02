@@ -2,6 +2,22 @@
 
 All official non-Play-Store universal APK releases of **SimplyPlay** (`com.thewizard.simplyplay.iptv`) by [**TheWizardApps.com**](https://thewizardapps.com).
 
+## `v1.2.10` (Build `41`) — 2027-01-02
+
+### What's New in `v1.2.10` *(cumulative release since `v1.2.1`)*
+- **Background Audio (Screen Off) & Lock-Screen Controls:** Opt-in foreground `mediaPlayback` service with Media3 `MediaSession` lock-screen/notification controls, automatic video-track disabling with screen off to save battery, live-edge reconnect on resume, and player/settings toggles.
+- **Group Channel Qualities (`+N`):** Collapses duplicate `UHD / FHD / HD / SD / HEVC / Backup` live channel feeds into expandable rows across Mobile and Android TV, saved in Settings and `.siptv` backups.
+- **Multi-Source Provider Filtering:** Source filter bars across Mobile & TV to browse Live TV, Movies, Series, Search, and bulk category hide/show actions per provider or across `All Sources`.
+- **Unified Cinema Ratings Scorecard & Native TV Details Panel:** Live IMDb, Rotten Tomatoes, and Metacritic ratings on Mobile & TV (with optional BYOK OMDb key or live proxy), smarter multi-season TV series matching with rich cast/writer/awards/network/status fallback, balanced 1-score card layouts, and a native 10-foot **Details, Cast & Ratings** dialog on TV with non-focusable QR companion (zero browser/YouTube kickout).
+- **Episode Back Navigation & Restored Mobile Trailer Button:** Pressing Back during episode playback returns straight to that Series' detail page on both Mobile and TV, and the **Trailer** button is restored on Mobile Movie & Series detail sheets.
+- **Sports Hub Overhaul, Instant EPG Filter & Compatibility Fixes:** Zero-typing team/league follow picker, hidden-category recovery, inline QR switcher, Unicode title noise stripping, instant `Only with EPG` TV Guide filtering, HTTP 503 custom User-Agent fallback, Xtream session cookie handshake, and Play Vitals OOM/ANR hardening across all 22 bundled languages.
+
+### Checksums & Signing
+- **Package:** `com.thewizard.simplyplay.iptv` (`versionCode = 41`)
+- **Size:** `7.2 MB` (`7,511,637 bytes`)
+- **APK SHA-256:** `8c93df73a959862cad55cdce4557d9a6f8adacca0f9160419fe2bf66728141c7`
+- **Signing Certificate SHA-256:** `d927b55f9423bc3afe661c9de80f8fcd054f28d7d28a2edeadf1662265adab67`
+
 ## `v1.2.1` (Build `32`) — 2026-12-29
 
 ### What's New in `v1.2.1`
